@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hau Vu Duy's software development portfolio, resume, and projects.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Hau Vu Duy | Developer Portfolio</title>
+  <style>
+    :root { color-scheme: dark; --bg: #0b1220; --panel: #141f33; --text: #eaf0fa; --muted: #acb9cb; --line:#304159; --accent:#70e0c4; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:inherit; }
+    a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    .container { width:min(940px, calc(100% - 40px)); margin:auto; }
+    header { border-bottom:1px solid var(--line); }
+    nav { display:flex; align-items:center; justify-content:space-between; gap:20px; min-height:72px; }
+    .brand { font-size:1.05rem; font-weight:800; letter-spacing:-.025em; text-decoration:none; }
+    .links { display:flex; flex-wrap:wrap; gap:18px; }
+    .links a { font-size:.9rem; color:var(--muted); text-decoration:none; }
+    .links a:hover, .text-link:hover { color:var(--accent); }
+    .hero { padding:92px 0 70px; }
+    .eyebrow { margin:0 0 12px; text-transform:uppercase; letter-spacing:.15em; font-size:.78rem; color:var(--accent); font-weight:700; }
+    h1,h2,h3 { line-height:1.2; letter-spacing:-.035em; }
+    h1 { font-size:clamp(2.8rem, 8vw, 4.7rem); margin:0 0 16px; }
+    h2 { font-size:1.7rem; margin:0 0 17px; }
+    h3 { font-size:1.22rem; margin:0 0 10px; }
+    .hero p:not(.eyebrow) { color:var(--muted); font-size:1.08rem; max-width:650px; margin:0 0 27px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; }
+    .button { display:inline-block; padding:11px 18px; border:1px solid var(--accent); border-radius:10px; background:var(--accent); color:#08281f; text-decoration:none; font-weight:750; }
+    .button.secondary { background:transparent; color:var(--text); border-color:var(--line); }
+    .button:hover { filter:brightness(1.08); }
+    section { padding:38px 0; scroll-margin-top:20px; }
+    .lead { max-width:760px; color:var(--muted); }
+    .card { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:26px; }
+    .kicker { display:block; color:var(--accent); text-transform:uppercase; font-size:.78rem; letter-spacing:.12em; font-weight:750; margin-bottom:12px; }
+    .card p { color:var(--muted); margin:0 0 15px; }
+    .tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 22px; }
+    .tag { border:1px solid var(--line); border-radius:100px; padding:3px 10px; font-size:.83rem; color:#cbd5e1; }
+    .text-link { text-decoration:none; color:var(--accent); font-weight:750; }
+    ul { padding-left:20px; color:var(--muted); }
+    footer { border-top:1px solid var(--line); padding:24px 0 40px; font-size:.9rem; color:var(--muted); }
+    footer a { color:var(--text); }
+    @media (max-width:600px) { nav { align-items:flex-start; flex-direction:column; padding:18px 0; gap:8px; } .links { gap:14px; } .hero { padding:60px 0 36px; } .card { padding:20px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container" aria-label="Main navigation">
+      <a class="brand" href="#home">Hau Vu Duy</a>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="hero" id="home">
+      <p class="eyebrow">Student Developer · University of Central Oklahoma</p>
+      <h1>Hello, I'm Hau.</h1>
+      <p>I am a student interested in software development. I build practical applications and develop my programming skills through hands-on projects.</p>
+      <div class="actions">
+        <a class="button" href="#projects">View My Project</a>
+        <a class="button secondary" href="resume.html">View My Resume</a>
+      </div>
+    </div>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p class="lead">I study at the University of Central Oklahoma and have worked with C#, .NET, Windows Forms, and core programming concepts in my CMSC 2413 Visual Programming coursework.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Project</h2>
+      <article class="card">
+        <span class="kicker">Course Project · CMSC 2413</span>
+        <h3>Student Grade Management System</h3>
+        <p>A C# Windows Forms desktop application for managing student records. Users can add, search, and delete records, calculate average grades, and view pass/fail results.</p>
+        <div class="tags" aria-label="Technologies used">
+          <span class="tag">C#</span>
+          <span class="tag">.NET</span>
+          <span class="tag">Windows Forms</span>
+          <span class="tag">Visual Studio</span>
+        </div>
+        <a class="text-link" href="https://github.com/hvuduy-ctrl/StudentGradeManager" target="_blank" rel="noopener noreferrer">View GitHub Repository ↗</a>
+      </article>
+    </section>
+
+    <section id="resume">
+      <h2>Professional Resume</h2>
+      <p class="lead">My resume includes my education, technical skills, and software development project experience.</p>
+      <a class="button secondary" href="resume.html">Open Resume</a>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="lead">You can explore my code and projects on GitHub.</p>
+      <a class="text-link" href="https://github.com/hvuduy-ctrl" target="_blank" rel="noopener noreferrer">github.com/hvuduy-ctrl ↗</a>
+    </section>
+  </main>
+
+  <footer><div class="container">© 2026 Hau Vu Duy · Built with HTML and CSS · <a href="resume.html">Resume</a></div></footer>
+</body>
+</html>
